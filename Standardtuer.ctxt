@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Standardtuer
+comment0.text=\n\ Beschreibt\ eine\ Standardt\u00FCr\ und\ die\ daf\u00FCr\ ben\u00F6tigten\ Ressourcen.\n\n\ @author\ Gruppe\ 15\n\ @version\ 17.12.2025\n
+comment1.params=
+comment1.target=int\ getHolzeinheiten()
+comment1.text=\n\ Gibt\ die\ Anzahl\ der\ Holzeinheiten\ zur\u00FCck,\ die\ f\u00FCr\ eine\ Standardt\u00FCr\ ben\u00F6tigt\ werden.\n\ \n\ @return\ Anzahl\ der\ Holzeinheiten\n
+comment2.params=
+comment2.target=int\ getSchrauben()
+comment2.text=\n\ Gibt\ die\ Anzahl\ der\ Schrauben\ zur\u00FCck,\ die\ f\u00FCr\ eine\ Standardt\u00FCr\ ben\u00F6tigt\ werden.\n\ \n\ @return\ Anzahl\ der\ Schrauben\n
+comment3.params=
+comment3.target=int\ getFarbeinheiten()
+comment3.text=\n\ Gibt\ die\ Anzahl\ der\ Farbeinheiten\ zur\u00FCck,\ die\ f\u00FCr\ eine\ Standardt\u00FCr\ ben\u00F6tigt\ werden.\n\ \n\ @return\ Anzahl\ der\ Farbeinheiten\n
+comment4.params=
+comment4.target=int\ getKartoneinheiten()
+comment4.text=\n\ Gibt\ die\ Anzahl\ der\ Kartoneinheiten\ zur\u00FCck,\ die\ f\u00FCr\ die\ Verpackung\ einer\ Standardt\u00FCr\ ben\u00F6tigt\ werden.\n\ \n\ @return\ Anzahl\ der\ Kartoneinheiten\n
+comment5.params=
+comment5.target=int\ getProduktionsZeit()
+comment5.text=\n\ Gibt\ die\ Produktionszeit\ in\ Minuten\ zur\u00FCck,\ die\ f\u00FCr\ eine\ Standardt\u00FCr\ ben\u00F6tigt\ wird.\n\ \n\ @return\ Produktionszeit\ in\ Minuten\n
+numComments=6

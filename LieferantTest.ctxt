@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=LieferantTest
+comment0.text=\n\ Die\ Test-Klasse\ der\ Klasse\ Lieferant,\ um\ die\ eine\ Methode\ zu\ pr\u00FCfen.\n\n\ @author\ Gruppe\ 15\n\ @version\ 17.12.2025\n
+comment1.params=
+comment1.target=LieferantTest()
+comment1.text=\n\ Konstruktor\ von\ StandardtuerTest\n
+comment2.params=
+comment2.target=void\ setUp()
+comment2.text=\n\ Setzt\ das\ Testger\u00FCst\ f\u00FCr\ den\ Test.\n\ Wird\ vor\ jeder\ Testfall-Methode\ aufgerufen.\n
+comment3.params=
+comment3.target=void\ tearDown()
+comment3.text=\n\ Gibt\ das\ Testger\u00FCst\ wieder\ frei.\n\ Wird\ nach\ jeder\ Testfall-Methode\ aufgerufen.\n
+comment4.params=
+comment4.target=void\ testWareBestellen()
+comment4.text=\n\ Testet\ die\ Methode\ wareBestellen\ mit\ typischen\ positiven\ Eingabewerten.\n\ Stellt\ sicher,\ dass\ die\ Methode\ true\ zur\u00FCckgibt,\ wenn\ die\ Bestellung\ erfolgreich\ ist.\n
+comment5.params=
+comment5.target=void\ testLieferungAbgeschlossen()
+comment5.text=\n\ Testet,\ ob\ eine\ Lieferung\ nach\ Ablauf\ der\ Verz\u00F6gerung\ abgeschlossen\ wird.\n
+numComments=6

@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=Holzbearbeitungs_Roboter
+comment0.text=\n\ Spezialisierte\ Roboterklasse\ f\u00FCr\ die\ Holzbearbeitung,\ basierend\ auf\ der\ Basisklasse\ Roboter.\n\ Sie\ \u00FCbernimmt\ die\ Bearbeitung\ von\ Standard-\ und\ Premiumt\u00FCren\ und\ setzt\ deren\ Fortschritt.\n\n\ Produktionszeiten\:\n\ -\ Standardt\u00FCr\:\ 10\ Minuten\ (simuliert\ als\ 0.16\ Sekunden)\n\ -\ Premiumt\u00FCr\:\ 30\ Minuten\ (simuliert\ als\ 0.5\ Sekunden)\n\n\ @author\ Gruppe\ 15\n\ @version\ 17.12.2025\n
+comment1.params=
+comment1.target=Holzbearbeitungs_Roboter()
+comment1.text=\n\ Konstruktor\ der\ Klasse\ Holzbearbeitungs_Roboter,\ ruft\ den\ Superklassen-Konstruktor\ auf.\n
+comment2.params=produkt
+comment2.target=void\ produziereProdukt(Produkt)
+comment2.text=\n\ Simuliert\ die\ Holzbearbeitung\ f\u00FCr\ ein\ Produkt.\n\ Der\ Thread\ schl\u00E4ft\ 10\ Minuten\ (167\ Millisekunden)\ bei\ Standardt\u00FCren\n\ oder\ 30\ Minuten\ (500\ Millisekunden)\ bei\ Premiumt\u00FCren,\ um\ die\ Bearbeitungszeit\ nachzustellen.\n\ Nach\ Abschluss\ wird\ das\ Produkt\ f\u00FCr\ den\ n\u00E4chsten\ Schritt\ markiert.\n\n\ @param\ produkt\ Produkt,\ das\ produziert\ wird\n\n
+numComments=3

@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=Holzbearbeitungs_RoboterTest
+comment0.text=\n\ Test-Klasse\ f\u00FCr\ die\ Holzbearbeitungs_Roboter\ Klasse.\n\ Es\ wird\ \u00FCberpr\u00FCft,\ ob\ der\ Roboter\ die\ Produkte\ korrekt\ bearbeitet\ und\n\ den\ Zustand\ der\ Produkte\ entsprechend\ \u00E4ndert.\n\n\ @author\ Gruppe\ 15\n\ @version\ 17.12.2025\n
+comment1.params=
+comment1.target=void\ setUp()
+comment1.text=\n\ Setzt\ das\ Testger\u00FCst\ f\u00FCr\ die\ Tests.\n\ Diese\ Methode\ wird\ vor\ jeder\ Testfall-Methode\ ausgef\u00FChrt.\n
+comment2.params=
+comment2.target=void\ tearDown()
+comment2.text=\n\ Gibt\ Ressourcen\ nach\ den\ Tests\ wieder\ frei.\n\ Diese\ Methode\ wird\ nach\ jeder\ Testfall-Methode\ ausgef\u00FChrt.\n
+comment3.params=
+comment3.target=void\ testBearbeiteStandardtuer()
+comment3.text=\n\ Test\ 1\:\ Testet\ die\ Bearbeitung\ einer\ Standardt\u00FCr\ durch\ den\ Roboter.\n
+comment4.params=
+comment4.target=void\ testBearbeitePremiumtuer()
+comment4.text=\n\ Test\ 2\:\ Testet\ die\ Bearbeitung\ einer\ Premiumt\u00FCr\ durch\ den\ Roboter.\n
+comment5.params=
+comment5.target=void\ testLeereWarteschlange()
+comment5.text=\n\ Test\ 3\:\ Testet\ das\ Verhalten\ des\ Roboters\ bei\ einer\ leeren\ Warteschlange.\n
+comment6.params=produkt
+comment6.target=void\ waitForProductCompletion(Produkt)
+comment6.text=\n\ Hilfsmethode,\ um\ auf\ die\ Bearbeitung\ eines\ Produkts\ zu\ warten.\n\ \n\ @param\ produkt\ Produkt\ auf\ das\ gewartet\ wird\n
+numComments=7

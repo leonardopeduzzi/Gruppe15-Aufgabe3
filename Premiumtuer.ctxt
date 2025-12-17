@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=Premiumtuer
+comment0.text=\n\ Beschreibt\ eine\ Premiumt\u00FCr\ und\ die\ ben\u00F6tigten\ Materialien\ f\u00FCr\ die\ Fertigung.\n\n\ @author\ Gruppe\ 15\n\ @version\ 17.12.2025\n
+comment1.params=
+comment1.target=int\ getHolzeinheiten()
+comment1.text=\n\ Gibt\ die\ Anzahl\ der\ Holzeinheiten\ zur\u00FCck,\ die\ f\u00FCr\ eine\ Premiumt\u00FCr\ ben\u00F6tigt\ werden.\n\ \n\ @return\ Anzahl\ der\ Holzeinheiten\n
+comment2.params=
+comment2.target=int\ getSchrauben()
+comment2.text=\n\ Gibt\ die\ Anzahl\ der\ Schrauben\ zur\u00FCck,\ die\ f\u00FCr\ eine\ Premiumt\u00FCr\ ben\u00F6tigt\ werden.\n\ \n\ @return\ Anzahl\ der\ Schrauben\n
+comment3.params=
+comment3.target=int\ getGlaseinheiten()
+comment3.text=\n\ Gibt\ die\ Anzahl\ der\ Glaseinheiten\ zur\u00FCck,\ die\ f\u00FCr\ eine\ Premiumt\u00FCr\ ben\u00F6tigt\ werden.\n\ \n\ @return\ Anzahl\ der\ Glaseinheiten\n
+comment4.params=
+comment4.target=int\ getFarbeinheiten()
+comment4.text=\n\ Gibt\ die\ Anzahl\ der\ Farbeinheiten\ zur\u00FCck,\ die\ f\u00FCr\ eine\ Premiumt\u00FCr\ ben\u00F6tigt\ werden.\n\ \n\ @return\ Anzahl\ der\ Farbeinheiten\n
+comment5.params=
+comment5.target=int\ getKartoneinheiten()
+comment5.text=\n\ Gibt\ die\ Anzahl\ der\ Kartoneinheiten\ zur\u00FCck,\ die\ f\u00FCr\ die\ Verpackung\ einer\ Premiumt\u00FCr\ ben\u00F6tigt\ werden.\n\ \n\ @return\ Anzahl\ der\ Kartoneinheiten\n
+comment6.params=
+comment6.target=int\ getProduktionsZeit()
+comment6.text=\n\ Gibt\ die\ Produktionszeit\ in\ Minuten\ zur\u00FCck,\ die\ f\u00FCr\ eine\ Premiumt\u00FCr\ ben\u00F6tigt\ wird.\n\ \n\ @return\ Produktionszeit\ in\ Minuten\n
+numComments=7

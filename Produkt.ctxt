@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=Produkt
+comment0.text=\n\ Basisklasse\ f\u00FCr\ alle\ Produkte\ wie\ Standardt\u00FCren\ und\ Premiumt\u00FCren.\n\ Sie\ h\u00E4lt\ gemeinsame\ Eigenschaften\ wie\ den\ Produktzustand\ bereit\ und\ stellt\n\ Hilfsmethoden\ zum\ \u00C4ndern\ oder\ Abfragen\ dieses\ Zustands\ zur\ Verf\u00FCgung.\ Die\n\ Produktionsschritte\ werden\ \u00FCber\ eine\ Liste\ von\ Stationen\ verwaltet.\n\n\ @author\ Gruppe\ 15\n\ @version\ 17.12.2025\n
+comment1.params=
+comment1.target=int\ aktuelleZustand()
+comment1.text=\n\ Gibt\ den\ aktuellen\ Zustand\ des\ Produkts\ zur\u00FCck.\n\n\ @return\ zustand\ aktueller\ Status\ des\ Produkts\n
+comment2.params=neuerZustand
+comment2.target=void\ zustandAendern(int)
+comment2.text=\n\ Zustand\ des\ Produkts\ wird\ ge\u00E4ndert\n\n\ @param\ neuerZustand\:\ neuer\ Zustand\ des\ Produkt\n
+comment3.params=
+comment3.target=void\ naechsteProduktionsStation()
+comment3.text=\n\ Die\ Methode\ naechsteProduktionsStation\ extrahiert\ die\ Roboter\ aus\ der\ produktionsAblauf-Liste\ \n\ und\ f\u00FCgt\ das\ aktuelle\ Produkt\ zur\ Produktionsliste\ des\ Roboters\ hinzu.\n
+comment4.params=ablauf
+comment4.target=void\ setzeProduktionsAblauf(java.util.LinkedList)
+comment4.text=\n\ Die\ Methode\ setzeProduktionsAblauf\ bestimmt\ die\ Reihenfolge\ der\ Roboter\ in\ der\ Produktion\n\ \n\ @param\ ablauf\ Der\ konkrete\ Ablauf\ an\ Robotern,\ die\ die\ Bestellungen\ in\ der\ Produktion\ durchlaufen\n
+numComments=5

@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=RoboterTest
+comment0.text=\n\ Die\ Test-Klasse\ der\ Klasse\ Roboter,\ um\ die\ Queue-\ und\ Thread-Methoden\ zu\ pr\u00FCfen.\n\ Da\ Roboter\ eine\ abstrakte\ Klasse\ ist,\ wird\ eine\ Dummy-Klasse\ verwendet,\ um\ die\ abstrakte\ Methode\ zu\ implementieren.\n\n\ @author\ Gruppe\ 15\n\ @version\ 17.12.2025\n
+comment1.params=
+comment1.target=void\ setUp()
+comment1.text=\n\ Setzt\ das\ Testger\u00FCst\ f\u00FCr\ den\ Test.\n\ Wird\ vor\ jeder\ Testfall-Methode\ aufgerufen.\n
+comment2.params=
+comment2.target=void\ tearDown()
+comment2.text=\n\ Gibt\ das\ Testger\u00FCst\ wieder\ frei.\n\ Wird\ nach\ jeder\ Testfall-Methode\ aufgerufen.\n
+comment3.params=
+comment3.target=void\ testProduktZurWarteschlangeHinzufuegen()
+comment4.params=
+comment4.target=void\ testProduziereProdukt()
+comment5.params=
+comment5.target=void\ testVerhaltenBeiLeererWarteschlange()
+numComments=6

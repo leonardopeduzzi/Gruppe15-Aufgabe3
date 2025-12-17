@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Produktions_ManagerTest
+comment0.text=\n\ Die\ Test-Klasse\ der\ Klasse\ Produktions_Manager.\n\ Diese\ Klasse\ \u00FCberpr\u00FCft\ die\ Hauptfunktionen\ des\ Produktions-Managers\:\n\ \n\ 1.\ Hinzuf\u00FCgen\ von\ Bestellungen\ zur\ Warteschlange.\n\ 2.\ Starten\ und\ Verarbeiten\ der\ Produktion.\n\ 3.\ Verhalten\ bei\ leerer\ Bestellwarteschlange.\n\ \n\ Der\ Produktions_Manager\ arbeitet\ als\ Thread\ und\ verarbeitet\ Bestellungen,\n\ indem\ er\ die\ Produkte\ der\ Bestellungen\ an\ Roboter\ delegiert,\ die\ die\ Produkte\n\ bearbeiten\ und\ den\ Zustand\ der\ Produkte\ auf\ "fertiggestellt"\ (3)\ setzen.\n\ \n\ @author\ Gruppe\ 15\n\ @version\ 17.12.2025\n
+comment1.params=
+comment1.target=void\ setUp()
+comment1.text=\n\ Setzt\ das\ Testger\u00FCst\ f\u00FCr\ jeden\ Testfall\ neu\ auf.\n\ Diese\ Methode\ wird\ vor\ jeder\ Testfall-Methode\ automatisch\ ausgef\u00FChrt.\n
+comment2.params=
+comment2.target=void\ tearDown()
+comment2.text=\n\ Gibt\ das\ Testger\u00FCst\ nach\ jedem\ Testfall\ wieder\ frei.\n\ Diese\ Methode\ wird\ nach\ jeder\ Testfall-Methode\ automatisch\ ausgef\u00FChrt.\n
+comment3.params=
+comment3.target=void\ testBestellungHinzufuegen()
+comment3.text=\n\ Test\ 1\:\ Testet\ das\ Hinzuf\u00FCgen\ von\ Bestellungen\ zur\ Warteschlange\ des\ Produktions-Managers.\n\ Es\ wird\ gepr\u00FCft,\ ob\ die\ Bestellungen\ korrekt\ zur\ Warteschlange\ hinzugef\u00FCgt\ werden.\n
+comment4.params=
+comment4.target=void\ testProduktionVerarbeiten()
+comment4.text=\n\ Test\ 2\:\ Testet\ das\ Starten\ und\ Abschlie\u00DFen\ der\ Produktion\ durch\ den\ Produktions-Manager.\n\ Es\ wird\ gepr\u00FCft,\ ob\ die\ Produkte\ der\ Bestellungen\ nach\ der\ Verarbeitung\ den\n\ Zustand\ "fertiggestellt"\ (3)\ erreichen.\n
+comment5.params=
+comment5.target=void\ testLeereBestellWarteschlange()
+comment5.text=\n\ Test\ 3\:\ Testet\ das\ Verhalten\ des\ Produktions-Managers\ bei\ einer\ leeren\ Warteschlange.\n\ Es\ wird\ gepr\u00FCft,\ ob\ der\ Manager\ korrekt\ wartet\ und\ nicht\ vorzeitig\ beendet\ wird.\n
+numComments=6

@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=Lieferant
+comment0.text=\n\ Modelliert\ einen\ Lieferdienst,\ der\ Materialauftr\u00E4ge\ der\ Fabrik\ entgegennimmt\n\ und\ nach\ einer\ simulierten\ Verz\u00F6gerung\ von\ zwei\ Tagen\ zustellt.\n\n\ @author\ Gruppe\ 15\n\ @version\ 17.12.2025\n
+comment1.params=
+comment1.target=Lieferant()
+comment1.text=\n\ Standardkonstruktor\ f\u00FCr\ den\ Lieferanten.\n
+comment2.params=lieferVerzoegerungMillis
+comment2.target=Lieferant(long)
+comment2.text=\n\ Erweiterter\ Konstruktor,\ um\ die\ Lieferverz\u00F6gerung\ (z.B.\ f\u00FCr\ Tests)\ anzupassen.\n\n\ @param\ lieferVerzoegerungMillis\ Dauer\ in\ Millisekunden\ bis\ zur\ Auslieferung\n
+comment3.params=holzEinheiten\ schrauben\ farbEinheiten\ kartonEinheiten\ glasEinheiten
+comment3.target=boolean\ wareBestellen(int,\ int,\ int,\ int,\ int)
+comment3.text=\n\ Nimmt\ eine\ Bestellung\ entgegen\ und\ l\u00F6st\ den\ Versandprozess\ beim\ Lieferanten\ aus.\n\n\ @param\ holzEinheiten\ \ \ Anzahl\ bestellter\ Holzeinheiten\n\ @param\ schrauben\ \ \ \ \ \ \ Anzahl\ bestellter\ Schrauben\n\ @param\ farbEinheiten\ \ \ Anzahl\ bestellter\ Farbeinheiten\n\ @param\ kartonEinheiten\ Anzahl\ bestellter\ Kartoneinheiten\n\ @param\ glasEinheiten\ \ \ Anzahl\ bestellter\ Glaseinheiten\n
+comment4.params=
+comment4.target=void\ run()
+comment4.text=\n\ F\u00FChrt\ den\ Lieferprozess\ im\ separaten\ Thread\ aus.\n
+comment5.params=
+comment5.target=boolean\ istLieferungInBearbeitung()
+comment5.text=\n\ Pr\u00FCft,\ ob\ aktuell\ eine\ Zustellung\ abgewickelt\ wird.\n\n\ @return\ true,\ wenn\ eine\ Lieferung\ noch\ l\u00E4uft\n
+comment6.params=
+comment6.target=void\ warteAufLieferungAbschluss()
+comment6.text=\n\ Blockiert\ den\ Aufrufer,\ bis\ die\ laufende\ Lieferung\ beendet\ wurde.\n
+comment7.params=
+comment7.target=void\ stopLieferant()
+comment7.text=\n\ Beendet\ den\ Lieferanten-Thread.\n
+numComments=8

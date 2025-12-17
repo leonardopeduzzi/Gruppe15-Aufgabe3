@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=Produktions_Manager
+comment0.text=\n\ Thread-basierte\ Steuerungseinheit,\ die\ die\ Produktionsabl\u00E4ufe\ der\ Fabrik\ orchestriert.\n\ Sie\ b\u00FCndelt\ die\ Bestellverwaltung\ und\ die\ Zuordnung\ der\ Roboter.\n\n\ Funktionen\ der\ Klasse\:\n\ -\ H\u00E4lt\ Bestellungen\ bereit,\ die\ noch\ eingeplant\ werden\ m\u00FCssen.\n\ -\ \u00DCbergibt\ Produkte\ an\ die\ Roboter\ f\u00FCr\ die\ Bearbeitung.\n\ -\ Beobachtet\ den\ Fortschritt\ der\ laufenden\ Auftr\u00E4ge.\n\n\ Die\ Endlosschleife\ stellt\ sicher,\ dass\ kontinuierlich\ neue\ Bestellungen\ abgearbeitet\ werden.\n\n\ @author\ Gruppe\ 15\n\ @version\ 17.12.2025\n
+comment1.params=
+comment1.target=Produktions_Manager()
+comment1.text=\n\ Konstruktor\ der\ Klasse\ Produktions_Manager.\n
+comment2.params=bestellung
+comment2.target=void\ fuegeZuVerarbeitendeBestellungenHinzu(Bestellung)
+comment2.text=\n\ Sobald\ neue\ Bestellungen\ eintreffen,\ sollen\ diese\ zur\ LinkedList\ zuVerarbeitendeBestellungen\ hinzugef\u00FCgt\ werden.\n\ \n\ @param\ bestellung\ Die\ Bestellung,\ die\ verarbeitet\ werden\ soll\n
+comment3.params=bestellung
+comment3.target=void\ starteProduktion(Bestellung)
+comment3.text=\n\ Sobald\ Produkte\ als\ "zu\ verarbeiten"\ gelabelt\ sind,\ soll\ die\ Produtkion\ f\u00FCr\ diese\ gestartet\ werden\ k\u00F6nnen.\n\ Das\ macht\ diese\ Methode,\ in\ diesem\ Fall\ wird\ die\ Bestellung\ dem\ Holzbearbeitungs-Roboter\ zugeordnet.\n\ \n\ @param\ bestellung\ Die\ Bestellung,\ f\u00FCr\ die\ produziert\ werden\ soll\n
+comment4.params=
+comment4.target=void\ run()
+comment4.text=\n\ Die\ run-Methode\ wird\ ausgef\u00FChrt,\ sobald\ der\ thread\ gestartet\ wird.\n\ Diese\ pr\u00FCft\ konstant\ ob\ neue\ Bestellungen\ hinzukommen\ und\ startet\ deren\ Produktion.\n
+comment5.params=
+comment5.target=void\ pruefeAbgeschlosseneBestellungen()
+comment5.text=\n\ Diese\ Methode\ pr\u00FCft,\ ob\ Bestellungen\ im\ finalen\ Zustand\ -\ also\ fertiggestellt\ -\ sind\ und\ falls\ ja,\ labelt\ sie\ diese\ als\ abgeschlossen.\ \n
+comment6.params=
+comment6.target=void\ stopManager()
+comment6.text=\n\ Diese\ Methode\ stoppt\ den\ Produktions_Manager\n
+comment7.params=
+comment7.target=int\ getZuVerarbeitendeBestellungenSize()
+comment7.text=\n\ Getter-Methode\ f\u00FCr\ das\ Testing\n
+numComments=8
